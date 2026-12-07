@@ -1,6 +1,6 @@
 # MJC Labs studies
 
-Mr. Jackdaw Company runs short research studies out of curiosity and publishes them at [mrjackdaw.com/labs](https://mrjackdaw.com/labs). Each study asks one question of public data, answers it as far as the data allow, and keeps the code that produced every number here, so anyone can rerun or challenge it.
+Mr. Jackdaw Company runs short research studies out of curiosity and publishes them on [mrjackdaw.com](https://mrjackdaw.com). Each study asks one question of public data, answers it as far as the data allow, and keeps the code that produced every number here, so anyone can rerun or challenge it.
 
 The authors are software engineers working with an AI model, not professional researchers in the fields the studies touch. Every study names its assumptions, quotes the published results it is checked against, and says where its own analysis is unverified.
 
