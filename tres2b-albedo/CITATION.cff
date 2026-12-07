@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below, and cite the papers and data it builds on (docs/references.md)."
+type: software
+title: "TrES-2b: how dark is the planet? A replication of its Kepler albedo"
+authors:
+  - name: "MJC Labs, Mr. Jackdaw Company"
+abstract: >-
+  Re-measures the geometric albedo of the hot Jupiter TrES-2b from public Kepler
+  photometry and published infrared eclipse depths, following the joint
+  Gaussian-process method of Morris, Heng and Kitzmann (2024), and reports how
+  the result depends on the flux product, the noise model and the atmosphere model.
+keywords:
+  - exoplanets
+  - TrES-2b
+  - Kepler-1b
+  - geometric albedo
+  - phase curves

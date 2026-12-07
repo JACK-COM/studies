@@ -1,0 +1,22 @@
+sigma_f = 62.4 ppm; N = 49739 points, 15 quarters, 6034 in transit windows, 6023 in eclipse windows
+MAP: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 186 iterations, 23 s; potential 277023.5 -> 273985.2; Hessian eigenvalues -0.014..1.58e+07, negative 1
+MAP values: rp 0.12187, b 0.83664, ars 8.4222, B 0.86628, E 4.2267, Fd 8.9118, Fn 1.4413, sig_gp 17.153, ln_jit 4.0532, sig2 37.17, rho2 4.3767, rho 49.671
+sampled in 206.5 min; steps/iter median 63, divergences 0
+           mean      sd  eti89_lb  ...   r_hat  mcse_mean  mcse_sd
+Fd       7.8354  2.1040    4.4649  ...  0.9999     0.0384   0.0413
+Fn       0.3116  2.5868   -3.8007  ...  1.0003     0.0476   0.0567
+B        1.2270  0.7912   -0.0392  ...  1.0003     0.0132   0.0179
+E        4.3109  0.4110    3.6420  ...  1.0026     0.0077   0.0092
+rp       0.1218  0.0002    0.1215  ...  1.0016     0.0000   0.0000
+b        0.8371  0.0015    0.8347  ...  1.0051     0.0000   0.0000
+ars      8.4175  0.0193    8.3853  ...  1.0097     0.0004   0.0004
+u1       0.3094  0.0355    0.2525  ...  1.0001     0.0006   0.0008
+u2      -0.0243  0.0367   -0.0807  ...  0.9995     0.0006   0.0008
+sig_gp  40.9038  7.1242   29.1067  ...  1.0007     0.1817   0.1570
+ln_jit   4.0533  0.0033    4.0481  ...  0.9995     0.0001   0.0001
+rho     56.6111  3.2537   50.5341  ...  1.0020     0.0601   0.1091
+sig2    37.6914  1.0760   36.0670  ...  1.0030     0.0218   0.0244
+rho2     4.4500  0.2104    4.1166  ...  1.0000     0.0036   0.0050
+
+[14 rows x 9 columns]
+dayside-only geometric albedo bound Ag(all reflected) = 0.0376 [0.0273, 0.0477]

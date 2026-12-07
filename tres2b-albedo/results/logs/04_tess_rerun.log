@@ -1,0 +1,30 @@
+FORECAST  T_day  thermal_Kep  thermal_TESS   (reflection adds Ag*230 ppm in each band)
+          1500      0.7          2.7
+          1700      3.0          9.9
+          1800      5.5         17.1
+          1900      9.6         27.9
+          2000     15.9         43.6
+
+sectors: ['TESS Sector 26', 'TESS Sector 40', 'TESS Sector 41', 'TESS Sector 54', 'TESS Sector 55', 'TESS Sector 74', 'TESS Sector 75', 'TESS Sector 80', 'TESS Sector 81', 'TESS Sector 82']
+TESS points 169395, 2-min rms 2444 ppm
+TESS transit: T0 shift +0.2 min vs Kepler ephemeris, Rp/Rs=0.1234 (Kepler 0.1242)
+
+TESS ECLIPSE DEPTH  +31.7 ± 30.7 ppm (formal), 97 eclipses
+NULL TEST  20 off-eclipse phases: mean +1.1, scatter 32.7 ppm (formal predicts 30.7; ratio 1.07 = red-noise inflation)
+ADOPTED  +31.7 ± 32.7 ppm;  95% upper limit ~96 ppm
+POSITIVE CONTROL  injected 40 ppm at phase 0.30 -> recovered +68.1 ppm
+
+JOINT (flat priors T 1000-2600 K, Ag 0-0.3):
+  T_day 16/50/84/95%: 1140 / 1440 / 1720 / 1820 K
+  Ag    16/50/84/95%: 0.013 / 0.026 / 0.038 / 0.045
+
+POSITIVE CONTROL (recovered minus baseline at same phase), injected 40 ppm:
+  phase 0.25: baseline +14.4  injected +54.4  delta +40.00
+  phase 0.30: baseline +28.1  injected +68.1  delta +40.00
+  phase 0.35: baseline -62.4  injected -22.4  delta +40.00
+  phase 0.65: baseline +26.4  injected +66.4  delta +40.00
+  phase 0.70: baseline +0.6  injected +40.6  delta +40.00
+  phase 0.75: baseline -49.5  injected -9.5  delta +40.00
+  mean delta 40.00 (expect 40)
+TESS-alone 95% ceiling on T_day (Ag=0): ~2250 K
+Kepler-alone 95% ceiling on T_day (Ag=0): ~1940 K

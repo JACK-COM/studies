@@ -1,0 +1,24 @@
+Barclay et al. 2012: Ab 3.44 +0.35/-0.33, Ae 2.79 +0.44/-0.62, eclipse 6.5 +1.7/-1.8 ppm
+
+desaturation events found: 371, median spacing 2.98 d (test D is void if 0)
+
+A  flux product (long cadence)
+  LC PDCSAP                              N= 4.31±2.50  A= 2.94±1.12  B= 2.44±0.48  E= 3.59±0.54  day= 7.25  n=44068
+  LC SAP                                 N= 4.19±2.10  A= 4.46±0.94  B= 2.91±0.40  E= 2.77±0.45  day= 8.66  n=44126
+  LC SAP, cubic 2.5 d chunks             N= 2.09±4.10  A= 7.02±3.69  B=-0.09±1.88  E= 2.79±0.46  day= 9.11  n=43712
+
+D  momentum dumps
+  LC PDCSAP, drop 0.1 d after desat      N= 4.13±2.49  A= 3.11±1.13  B= 2.40±0.48  E= 3.58±0.54  day= 7.24  n=42761
+  LC PDCSAP, drop 0.25 d after desat     N= 3.73±2.62  A= 4.22±1.19  B= 2.87±0.52  E= 3.93±0.57  day= 7.95  n=39235
+  LC PDCSAP, drop 0.5 d after desat      N=21.17±10.76  A=-9.84±10.29  B=-1.91±4.62  E= 4.35±1.03  day=11.33  n=21214
+
+B  season jackknife (long cadence PDCSAP)
+  season 0 only                          N= 1.57±3.53  A= 3.80±1.61  B= 3.04±0.69  E= 1.60±0.77  day= 5.37  n=14520
+  season 1 only                          N= 6.21±3.61  A= 4.03±1.61  B= 2.79±0.68  E= 3.28±0.77  day=10.25  n=14578
+  season 2 only                          N=75.93±22.81  A=-51.04±10.07  B= 4.06±4.41  E=-3.79±4.91  day=24.89  n=816
+  season 3 only                          N= 1.23±5.65  A= 3.97±2.54  B= 1.19±1.10  E= 6.40±1.21  day= 5.20  n=14154
+
+C  short cadence
+  SC quarters: [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17]
+  SC PDCSAP                              N= 7.28±1.88  A= 1.25±0.84  B= 1.69±0.36  E= 1.94±0.41  day= 8.53  n=1334695
+  LC PDCSAP, same quarters as SC         N= 4.31±2.50  A= 2.94±1.12  B= 2.44±0.48  E= 3.59±0.54  day= 7.25  n=44068

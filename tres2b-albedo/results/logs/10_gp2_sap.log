@@ -1,0 +1,29 @@
+geometry Rp/Rs=0.1218 a/Rs=8.418; Kepler dayside 7.89 ± 2.10 ppm (09 NUTS posterior (rhofree_gp2_sap))
+
+1. Brightness temperatures (PHOENIX star, real IRAC curves)
+  Ks          620± 120 ppm  Tb =  1728 +81/-90 K
+  IRAC3.6    1270± 210 ppm  Tb =  1582 +91/-97 K
+  IRAC4.5    2300± 240 ppm  Tb =  1760 +83/-85 K
+  IRAC5.8    1990± 540 ppm  Tb =  1477 +186/-198 K
+  IRAC8.0    3590± 600 ppm  Tb =  1823 +188/-192 K
+  check: Croll et al. 2010 quote Ks Tb = 1636 ± 88 K. With a blackbody star Tb = 1691 K; PHOENIX is +8.9% vs a blackbody in Ks
+  IR blackbody T_day = 1686 K (1638-1732), chi2 4.1/4; Kepler thermal at T_day 2.40 ppm => Ag = 0.0262 ± 0.0100
+
+2. Grid posteriors (flat priors over T_eq 1200-2200 K, 9 gamma values; T_irr = sqrt(2) T_eq)
+  Na/K, Allard wings       chi2_min  6.1  lnZ   -5.98  Ag 0.0454 [0.0404, 0.0461]  Kepler thermal 1.32 ppm  T_eq 1400 K
+  Na/K, Burrows wings      chi2_min  4.3  lnZ   -5.13  Ag 0.0215 [0.0200, 0.0233]  Kepler thermal 2.09 ppm  T_eq 1425 K
+  Na/K Allard + TiO/VO     chi2_min  5.1  lnZ   -6.16  Ag 0.0062 [0.0016, 0.0083]  Kepler thermal 4.89 ppm  T_eq 1400 K
+  evidence relative to best: alk -0.85, bur +0.00, tio -1.03
+
+3. Best-model eclipse depth (ppm) at diagnostic wavelengths
+                    Na/K, Allard w  Na/K, Burrows   Na/K Allard + 
+  0.40 um blue continuum          35.1            35.2            25.4   spread    9.8
+  0.59 um Na D                   0.9             0.4             2.6   spread    2.2
+  0.70 um red continuum           1.6             5.4             6.6   spread    5.1
+  0.77 um K                      7.2             4.6            15.5   spread   10.9
+  1.00 um 1 um                  15.7            41.4            23.6   spread   25.7
+  1.25 um J                     52.5           116.1            49.5   spread   66.5
+  1.60 um H                    160.4           244.1           158.5   spread   85.6
+  2.20 um K-band               471.4           637.0           461.7   spread  175.3
+  3.60 um IRAC1               1442.3          1589.7          1482.2   spread  147.5
+  4.50 um IRAC2               2293.2          2158.1          2445.4   spread  287.3

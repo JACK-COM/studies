@@ -10,6 +10,7 @@ Each study arrives here when its article is published.
 
 | Study | Question |
 |---|---|
+| [tres2b-albedo](tres2b-albedo/README.md) | TrES-2b: how dark is the planet? |
 
 ## How a study folder is laid out
 
